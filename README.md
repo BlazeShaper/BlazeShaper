@@ -1,150 +1,58 @@
-<!-- ============ HEADER ============ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0a00,50:ff4500,100:ffae00&height=220&section=header&text=Uğur%20Yeşil&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=BlazeShaper%20🔥&descAlignY=58&descSize=22&animation=fadeIn" width="100%"/>
-</p>
+### Uğur Yeşil
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=FF6A00&center=true&vCenter=true&width=650&lines=Computer+Engineering+Student+%F0%9F%8E%93;Full-Stack+Developer+%7C+.NET+%2B+React+%E2%9A%A1;Building+AI-powered+developer+tools+%F0%9F%A4%96;Clean+Architecture+enthusiast+%F0%9F%8F%97%EF%B8%8F;Always+learning%2C+always+shipping+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
-</p>
+Computer engineering student at Amasya University, building full-stack apps with **.NET** and **React**, and developer tools around AI.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/u%C4%9Fur-ye%C5%9Fil-636289336">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/BlazeShaper?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=BlazeShaper&label=Profile%20Views&color=ff6a00&style=for-the-badge" alt="profile views"/>
-</p>
+Right now I'm working on [All-in-One](https://github.com/BlazeShaper/All-in-One), a local command center for running multiple AI coding agents across projects and accounts. Before that I built an HR & task management system with Clean Architecture during my internship, an AutoML platform, and a computer-vision tool that suggests business locations from street footage.
 
----
+[LinkedIn](https://www.linkedin.com/in/u%C4%9Fur-ye%C5%9Fil-636289336) · Türkiye
 
-## 🔥 About Me
-
-```csharp
-public class BlazeShaper : Developer
-{
-    public string Name      => "Uğur Yeşil";
-    public string Location  => "Türkiye 🇹🇷";
-    public string Education => "Computer Engineering @ Amasya University";
-
-    public string[] Stack     => ["C#", ".NET", "React", "TypeScript", "Python", "C++"];
-    public string[] Focus     => ["Full-Stack Web", "AI Dev Tools", "Clean Architecture"];
-    public string   Currently => "Building a multi-agent AI command center 🤖";
-    public string   FunFact   => "I turn coffee into code ☕ → 💻";
-}
-```
-
-- 🤖 Building **AI-powered developer tools** — multi-agent orchestration, AutoML, computer vision
-- 🏗️ Writing **.NET + React** apps with **Clean Architecture**
-- 🎮 Started with **C++** console apps and **C# WinForms** games — still love building things from scratch
-- 💬 Ask me about **.NET, React, Python, AI integrations**
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,react,ts,js,python,fastapi,cpp&perline=8&theme=dark" />
-  </a>
-  <br/>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,docker,git,github,vscode,visualstudio,windows&perline=8&theme=dark" />
-  </a>
-</p>
-
-## 🚀 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/BlazeShaper/All-in-One">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=BlazeShaper&repo=All-in-One&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff6a00&icon_color=ffae00" />
-  </a>
-  <a href="https://github.com/BlazeShaper/HRTaskManagement">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=BlazeShaper&repo=HRTaskManagement&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff6a00&icon_color=ffae00" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/BlazeShaper/AutoLLM">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=BlazeShaper&repo=AutoLLM&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff6a00&icon_color=ffae00" />
-  </a>
-  <a href="https://github.com/BlazeShaper/StreetLens">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=BlazeShaper&repo=StreetLens&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff6a00&icon_color=ffae00" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/BlazeShaper/SanalLab">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=BlazeShaper&repo=SanalLab&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff6a00&icon_color=ffae00" />
-  </a>
-  <a href="https://github.com/BlazeShaper/Kingdom-Gatekeeper">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=BlazeShaper&repo=Kingdom-Gatekeeper&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff6a00&icon_color=ffae00" />
-  </a>
-</p>
-
-<details>
-<summary><b>📂 More projects (click to expand)</b></summary>
 <br/>
 
-| Project | What it is | Tech |
-|---|---|---|
-| [CleanArchitecture.2026](https://github.com/BlazeShaper/CleanArchitecture.2026) | Layered Clean Architecture template (Domain / Application / Infrastructure / WebAPI) | `C#` `.NET` |
-| [ProjelerAPI](https://github.com/BlazeShaper/ProjelerAPI) | Multi-project workspace for learning API design & integrations | `C#` `ASP.NET Core` |
-| [A Robot Restaurant](https://github.com/BlazeShaper/A--Robot-restourant) | Restaurant simulation built around a shortest-path algorithm | `Python` |
-| [-parking](https://github.com/BlazeShaper/-parking) | Parking lot management app | `Python` |
-| [BankSystem](https://github.com/BlazeShaper/BankSystem) | Console bank account management with file storage | `C++` |
-| [PasswordManagement](https://github.com/BlazeShaper/PasswordManagement) | Console password manager with hidden input | `C++` |
-| [SuperMarketBillSystem](https://github.com/BlazeShaper/SuperMarketBillSystem) | Supermarket billing system | `C++` |
-| [TodoList](https://github.com/BlazeShaper/TodoList) | Console to-do list | `C++` |
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cs,dotnet,react,ts,python,fastapi,cpp,docker,git&theme=dark" /></a>
+
+<br/>
+
+#### Selected work
+
+| | |
+|---|---|
+| [**All-in-One**](https://github.com/BlazeShaper/All-in-One) | Multi-project, multi-account command center for AI coding agents. `.NET 10` `React 19` `TypeScript` |
+| [**WorkSphere**](https://github.com/BlazeShaper/HRTaskManagement) | HR & task management system built on Clean Architecture. `.NET 9` `React` `TypeScript` |
+| [**AutoLLM**](https://github.com/BlazeShaper/AutoLLM) | AutoML platform on Streamlit and PyCaret: upload a dataset, get a trained model. `Python` |
+| [**StreetLens**](https://github.com/BlazeShaper/StreetLens) | Pedestrian demographic analysis from street cameras, with Gemini-based location suggestions. `Python` `CV` |
+| [**SanalLab**](https://github.com/BlazeShaper/SanalLab) | Interactive physics experiments in the browser, backed by FastAPI. `Python` `JavaScript` |
+| [**Kingdom-Gatekeeper**](https://github.com/BlazeShaper/Kingdom-Gatekeeper) | Border-control strategy game where you decide who enters the kingdom. `C#` `WinForms` |
+
+<details>
+<summary>Older and smaller projects</summary>
+<br/>
+
+[CleanArchitecture.2026](https://github.com/BlazeShaper/CleanArchitecture.2026) · [ProjelerAPI](https://github.com/BlazeShaper/ProjelerAPI) · [A Robot Restaurant](https://github.com/BlazeShaper/A--Robot-restourant) · [Parking](https://github.com/BlazeShaper/-parking) · [BankSystem](https://github.com/BlazeShaper/BankSystem) · [PasswordManagement](https://github.com/BlazeShaper/PasswordManagement) · [SuperMarketBillSystem](https://github.com/BlazeShaper/SuperMarketBillSystem) · [TodoList](https://github.com/BlazeShaper/TodoList)
 
 </details>
 
-## ⚡ Recently Active
+#### Recently active
 
-<!-- Bu tablo her gün GitHub Actions ile otomatik güncellenir -->
 <!--RECENT:START-->
-| Project | Language | Last update |
-|---|---|---|
-| [**All-in-One**](https://github.com/BlazeShaper/All-in-One)<br><sub>Claude Code ve Antigravity CLI için yerel, çoklu projeli, alt ajan ve çoklu h...</sub> | `C#` | 3 days ago |
-| [**.NET-ve-Entity-FrameWork-StajBitirmeSorular-**](https://github.com/BlazeShaper/.NET-ve-Entity-FrameWork-StajBitirmeSorular-)<br><sub>.NET ve Entity FrameWork ile alakalı sorular ve çözümleri</sub> | `-` | 3 months ago |
-| [**.NET-ve-Entity-FrameWork-Sorular-**](https://github.com/BlazeShaper/.NET-ve-Entity-FrameWork-Sorular-)<br><sub>.NET ve Entity FrameWork ile alakalı sorular ve çözümleri</sub> | `-` | 3 months ago |
-| [**CleanArchitecture.2026**](https://github.com/BlazeShaper/CleanArchitecture.2026) | `C#` | 4 months ago |
-| [**ProjelerAPI**](https://github.com/BlazeShaper/ProjelerAPI) | `C#` | 4 months ago |
 <!--RECENT:END-->
 
-## 📊 GitHub Stats
+#### Activity
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=BlazeShaper&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff6a00&icon_color=ffae00&text_color=e6e6e6&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BlazeShaper&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff6a00&text_color=e6e6e6" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=BlazeShaper&show_icons=true&hide_border=true&hide_title=true&count_private=true&theme=github_dark" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=BlazeShaper&show_icons=true&hide_border=true&hide_title=true&count_private=true&theme=default" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=BlazeShaper&layout=compact&langs_count=6&hide_border=true&hide_title=true&theme=github_dark" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BlazeShaper&layout=compact&langs_count=6&hide_border=true&hide_title=true&theme=default" />
+</picture>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=BlazeShaper&theme=radical&hide_border=true&background=0d1117&ring=ff6a00&fire=ff4500&currStreakLabel=ffae00&sideLabels=ff6a00&dates=e6e6e6" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+  <img alt="3D contribution graph" src="./profile-3d-contrib/profile-green.svg" />
+</picture>
 
-## 🏙️ My Contributions in 3D
-
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
-</p>
-
-## 🐍 Watch the snake eat my contributions
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BlazeShaper/BlazeShaper/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BlazeShaper/BlazeShaper/output/github-snake.svg" />
-    <img alt="snake animation" src="https://raw.githubusercontent.com/BlazeShaper/BlazeShaper/output/github-snake-dark.svg" />
-  </picture>
-</p>
-
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=FFAE00&center=true&vCenter=true&width=500&lines=Thanks+for+stopping+by!+%E2%AD%90+Star+a+repo+if+you+like+it;Let's+build+something+together+%F0%9F%A4%9D" />
-</p>
-
-<!-- ============ FOOTER ============ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffae00,50:ff4500,100:1a0a00&height=120&section=footer" width="100%"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BlazeShaper/BlazeShaper/output/github-snake-dark.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/BlazeShaper/BlazeShaper/output/github-snake.svg" />
+</picture>
