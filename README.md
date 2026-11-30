@@ -73,16 +73,6 @@ public:
   <img src="https://streak-stats.demolab.com?user=BlazeShaper&theme=radical&hide_border=true&background=0d1117&ring=ff6a00&fire=ff4500&currStreakLabel=ffae00&sideLabels=ff6a00&dates=e6e6e6" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=BlazeShaper&theme=radical&no-frame=true&no-bg=true&margin-w=10&column=6" />
-</p>
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BlazeShaper&bg_color=0d1117&color=ffae00&line=ff4500&point=ffffff&area=true&area_color=ff6a00&hide_border=true" width="100%"/>
-</p>
-
 ## 🐍 Watch the snake eat my contributions
 
 <p align="center">
