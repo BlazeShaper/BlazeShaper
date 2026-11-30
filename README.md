@@ -102,6 +102,13 @@ public class BlazeShaper : Developer
 
 <!-- Bu tablo her gün GitHub Actions ile otomatik güncellenir -->
 <!--RECENT:START-->
+| Project | Language | Last update |
+|---|---|---|
+| [**All-in-One**](https://github.com/BlazeShaper/All-in-One)<br><sub>Claude Code ve Antigravity CLI için yerel, çoklu projeli, alt ajan ve çoklu h...</sub> | `C#` | 3 days ago |
+| [**.NET-ve-Entity-FrameWork-StajBitirmeSorular-**](https://github.com/BlazeShaper/.NET-ve-Entity-FrameWork-StajBitirmeSorular-)<br><sub>.NET ve Entity FrameWork ile alakalı sorular ve çözümleri</sub> | `-` | 3 months ago |
+| [**.NET-ve-Entity-FrameWork-Sorular-**](https://github.com/BlazeShaper/.NET-ve-Entity-FrameWork-Sorular-)<br><sub>.NET ve Entity FrameWork ile alakalı sorular ve çözümleri</sub> | `-` | 3 months ago |
+| [**CleanArchitecture.2026**](https://github.com/BlazeShaper/CleanArchitecture.2026) | `C#` | 4 months ago |
+| [**ProjelerAPI**](https://github.com/BlazeShaper/ProjelerAPI) | `C#` | 4 months ago |
 <!--RECENT:END-->
 
 ## 📊 GitHub Stats
