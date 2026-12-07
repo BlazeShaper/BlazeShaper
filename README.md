@@ -36,11 +36,11 @@ Right now I'm working on [All-in-One](https://github.com/BlazeShaper/All-in-One)
 <!--RECENT:START-->
 | Project | Language | Last update |
 |---|---|---|
-| [**All-in-One**](https://github.com/BlazeShaper/All-in-One)<br><sub>Claude Code ve Antigravity CLI için yerel, çoklu projeli, alt ajan ve çoklu h...</sub> | `C#` | 8 days ago |
+| [**ahenk**](https://github.com/BlazeShaper/ahenk)<br><sub>Ahenk - Rust ile yazilmis Android muzik calar (Ses Haritasi, Akis modu, Hizli...</sub> | `Rust` | today |
+| [**All-in-One**](https://github.com/BlazeShaper/All-in-One)<br><sub>Claude Code ve Antigravity CLI için yerel, çoklu projeli, alt ajan ve çoklu h...</sub> | `C#` | 9 days ago |
 | [**.NET-ve-Entity-FrameWork-StajBitirmeSorular-**](https://github.com/BlazeShaper/.NET-ve-Entity-FrameWork-StajBitirmeSorular-)<br><sub>.NET ve Entity FrameWork ile alakalı sorular ve çözümleri</sub> | `-` | 3 months ago |
 | [**.NET-ve-Entity-FrameWork-Sorular-**](https://github.com/BlazeShaper/.NET-ve-Entity-FrameWork-Sorular-)<br><sub>.NET ve Entity FrameWork ile alakalı sorular ve çözümleri</sub> | `-` | 4 months ago |
 | [**CleanArchitecture.2026**](https://github.com/BlazeShaper/CleanArchitecture.2026)<br><sub>.NET Clean Architecture şablonu: Domain, Application, Infrastructure ve WebAP...</sub> | `C#` | 4 months ago |
-| [**ProjelerAPI**](https://github.com/BlazeShaper/ProjelerAPI)<br><sub>ASP.NET Core ile API tasarımı ve entegrasyonlarını öğrenme projeleri (tek çöz...</sub> | `C#` | 4 months ago |
 <!--RECENT:END-->
 
 #### Activity
