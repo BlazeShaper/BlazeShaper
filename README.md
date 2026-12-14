@@ -36,11 +36,11 @@ Right now I'm working on [All-in-One](https://github.com/BlazeShaper/All-in-One)
 <!--RECENT:START-->
 | Project | Language | Last update |
 |---|---|---|
-| [**ahenk**](https://github.com/BlazeShaper/ahenk)<br><sub>Ahenk - Rust ile yazilmis Android muzik calar (Ses Haritasi, Akis modu, Hizli...</sub> | `Rust` | 6 days ago |
-| [**All-in-One**](https://github.com/BlazeShaper/All-in-One)<br><sub>Claude Code ve Antigravity CLI için yerel, çoklu projeli, alt ajan ve çoklu h...</sub> | `C#` | 16 days ago |
+| [**scene-tone-match**](https://github.com/BlazeShaper/scene-tone-match)<br><sub>Fog-aware scene tone estimation and safe step-wise tone correction for 3D gam...</sub> | `Python` | today |
+| [**web-design-craft**](https://github.com/BlazeShaper/web-design-craft)<br><sub>A Codex skill for responsive web design, brand palettes, typography and delib...</sub> | `Python` | today |
+| [**ahenk**](https://github.com/BlazeShaper/ahenk)<br><sub>Ahenk - Rust ile yazilmis Android muzik calar (Ses Haritasi, Akis modu, Hizli...</sub> | `Rust` | 7 days ago |
+| [**All-in-One**](https://github.com/BlazeShaper/All-in-One)<br><sub>Claude Code ve Antigravity CLI için yerel, çoklu projeli, alt ajan ve çoklu h...</sub> | `C#` | 17 days ago |
 | [**.NET-ve-Entity-FrameWork-StajBitirmeSorular-**](https://github.com/BlazeShaper/.NET-ve-Entity-FrameWork-StajBitirmeSorular-)<br><sub>.NET ve Entity FrameWork ile alakalı sorular ve çözümleri</sub> | `-` | 3 months ago |
-| [**.NET-ve-Entity-FrameWork-Sorular-**](https://github.com/BlazeShaper/.NET-ve-Entity-FrameWork-Sorular-)<br><sub>.NET ve Entity FrameWork ile alakalı sorular ve çözümleri</sub> | `-` | 4 months ago |
-| [**CleanArchitecture.2026**](https://github.com/BlazeShaper/CleanArchitecture.2026)<br><sub>.NET Clean Architecture şablonu: Domain, Application, Infrastructure ve WebAP...</sub> | `C#` | 4 months ago |
 <!--RECENT:END-->
 
 #### Activity
