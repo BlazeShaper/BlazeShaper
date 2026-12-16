@@ -37,8 +37,8 @@ Right now I'm working on [All-in-One](https://github.com/BlazeShaper/All-in-One)
 | Project | Language | Last update |
 |---|---|---|
 | [**scene-tone-match**](https://github.com/BlazeShaper/scene-tone-match)<br><sub>Fog-aware scene tone estimation and safe step-wise tone correction for 3D gam...</sub> | `Python` | today |
-| [**web-design-craft**](https://github.com/BlazeShaper/web-design-craft)<br><sub>A Codex skill for responsive web design, brand palettes, typography and delib...</sub> | `Python` | yesterday |
-| [**ahenk**](https://github.com/BlazeShaper/ahenk)<br><sub>Ahenk - Rust ile yazilmis Android muzik calar (Ses Haritasi, Akis modu, Hizli...</sub> | `Rust` | 8 days ago |
+| [**web-design-craft**](https://github.com/BlazeShaper/web-design-craft)<br><sub>A Codex skill for responsive web design, brand palettes, typography and delib...</sub> | `Python` | 2 days ago |
+| [**ahenk**](https://github.com/BlazeShaper/ahenk)<br><sub>Ahenk - Rust ile yazilmis Android muzik calar (Ses Haritasi, Akis modu, Hizli...</sub> | `Rust` | 9 days ago |
 | [**All-in-One**](https://github.com/BlazeShaper/All-in-One)<br><sub>Claude Code ve Antigravity CLI için yerel, çoklu projeli, alt ajan ve çoklu h...</sub> | `C#` | 18 days ago |
 | [**.NET-ve-Entity-FrameWork-StajBitirmeSorular-**](https://github.com/BlazeShaper/.NET-ve-Entity-FrameWork-StajBitirmeSorular-)<br><sub>.NET ve Entity FrameWork ile alakalı sorular ve çözümleri</sub> | `-` | 3 months ago |
 <!--RECENT:END-->
