@@ -36,11 +36,11 @@ Right now I'm working on [All-in-One](https://github.com/BlazeShaper/All-in-One)
 <!--RECENT:START-->
 | Project | Language | Last update |
 |---|---|---|
-| [**scene-tone-match**](https://github.com/BlazeShaper/scene-tone-match)<br><sub>Fog-aware scene tone estimation and safe step-wise tone correction for 3D gam...</sub> | `Python` | yesterday |
-| [**web-design-craft**](https://github.com/BlazeShaper/web-design-craft)<br><sub>A Codex skill for responsive web design, brand palettes, typography and delib...</sub> | `Python` | 4 days ago |
-| [**ahenk**](https://github.com/BlazeShaper/ahenk)<br><sub>Ahenk - Rust ile yazilmis Android muzik calar (Ses Haritasi, Akis modu, Hizli...</sub> | `Rust` | 11 days ago |
-| [**All-in-One**](https://github.com/BlazeShaper/All-in-One)<br><sub>Claude Code ve Antigravity CLI için yerel, çoklu projeli, alt ajan ve çoklu h...</sub> | `C#` | 21 days ago |
-| [**.NET-ve-Entity-FrameWork-StajBitirmeSorular-**](https://github.com/BlazeShaper/.NET-ve-Entity-FrameWork-StajBitirmeSorular-)<br><sub>.NET ve Entity FrameWork ile alakalı sorular ve çözümleri</sub> | `-` | 4 months ago |
+| [**iz**](https://github.com/BlazeShaper/iz)<br><sub>Okuduğun kitabı, izlediğin filmi unutma: kendi sözünle saklayan, günde 3 kez...</sub> | `Java` | today |
+| [**ahenk**](https://github.com/BlazeShaper/ahenk)<br><sub>Ahenk - Rust ile yazilmis Android muzik calar (Ses Haritasi, Akis modu, Hizli...</sub> | `Rust` | today |
+| [**scene-tone-match**](https://github.com/BlazeShaper/scene-tone-match)<br><sub>Fog-aware scene tone estimation and safe step-wise tone correction for 3D gam...</sub> | `Python` | 2 days ago |
+| [**web-design-craft**](https://github.com/BlazeShaper/web-design-craft)<br><sub>A Codex skill for responsive web design, brand palettes, typography and delib...</sub> | `Python` | 5 days ago |
+| [**All-in-One**](https://github.com/BlazeShaper/All-in-One)<br><sub>Claude Code ve Antigravity CLI için yerel, çoklu projeli, alt ajan ve çoklu h...</sub> | `C#` | 22 days ago |
 <!--RECENT:END-->
 
 #### Activity
