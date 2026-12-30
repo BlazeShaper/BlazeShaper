@@ -35,11 +35,11 @@ Computer engineering student at Amasya University, working toward AI engineering
 <!--RECENT:START-->
 | Project | Language | Last update |
 |---|---|---|
-| [**zangoc**](https://github.com/BlazeShaper/zangoc)<br><sub>Zangoç: arkadaşlarla tarayıcıda oynanan, karanlık folk-fantazi co-op masa oyunu</sub> | `C++` | 3 days ago |
-| [**scene-tone-match**](https://github.com/BlazeShaper/scene-tone-match)<br><sub>Fog-aware scene tone estimation and safe step-wise tone correction for 3D gam...</sub> | `Python` | 6 days ago |
-| [**iz**](https://github.com/BlazeShaper/iz)<br><sub>Android app that remembers the books, films and shows you finish, in your own...</sub> | `Java` | 7 days ago |
-| [**web-design-craft**](https://github.com/BlazeShaper/web-design-craft)<br><sub>A Codex skill for responsive web design, brand palettes, typography and delib...</sub> | `Python` | 7 days ago |
-| [**ahenk**](https://github.com/BlazeShaper/ahenk)<br><sub>Android music player written entirely in Rust: no Java, no Android SDK or NDK...</sub> | `Rust` | 7 days ago |
+| [**zangoc**](https://github.com/BlazeShaper/zangoc)<br><sub>Zangoç: arkadaşlarla tarayıcıda oynanan, karanlık folk-fantazi co-op masa oyunu</sub> | `C++` | 4 days ago |
+| [**scene-tone-match**](https://github.com/BlazeShaper/scene-tone-match)<br><sub>Fog-aware scene tone estimation and safe step-wise tone correction for 3D gam...</sub> | `Python` | 7 days ago |
+| [**iz**](https://github.com/BlazeShaper/iz)<br><sub>Android app that remembers the books, films and shows you finish, in your own...</sub> | `Java` | 8 days ago |
+| [**web-design-craft**](https://github.com/BlazeShaper/web-design-craft)<br><sub>A Codex skill for responsive web design, brand palettes, typography and delib...</sub> | `Python` | 8 days ago |
+| [**ahenk**](https://github.com/BlazeShaper/ahenk)<br><sub>Android music player written entirely in Rust: no Java, no Android SDK or NDK...</sub> | `Rust` | 8 days ago |
 <!--RECENT:END-->
 
 <picture>
